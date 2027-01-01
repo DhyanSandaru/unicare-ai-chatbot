@@ -1,0 +1,103 @@
+@prefix : <https://example.org/unicare#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:StudentConcern a rdfs:Class .
+:AcademicConcern a rdfs:Class ; rdfs:subClassOf :StudentConcern .
+:WellbeingConcern a rdfs:Class ; rdfs:subClassOf :StudentConcern .
+:SupportResource a rdfs:Class .
+:GuidanceDocument a rdfs:Class ; rdfs:subClassOf :SupportResource .
+:AcademicResource a rdfs:Class ; rdfs:subClassOf :SupportResource .
+:ReferralService a rdfs:Class ; rdfs:subClassOf :SupportResource .
+:CounsellingService a rdfs:Class ; rdfs:subClassOf :ReferralService .
+:StudentGroup a rdfs:Class .
+:KDUUndergraduates a :StudentGroup ;
+    rdfs:label "General Sir John Kotelawala Defence University undergraduates" .
+
+:hasConcern a rdf:Property ; rdfs:range :StudentConcern .
+:supportedBy a rdf:Property ; rdfs:range :SupportResource .
+:recommendsResource a rdf:Property ; rdfs:subPropertyOf :supportedBy .
+:requiresReferral a rdf:Property ; rdfs:subPropertyOf :supportedBy .
+:relatedConcern a rdf:Property ; rdfs:range :StudentConcern .
+:documentId a rdf:Property .
+:sourceUrl a rdf:Property .
+:appliesTo a rdf:Property .
+:audienceTerm a rdf:Property .
+:programmeTerm a rdf:Property .
+:intakeUnverified a rdf:Property .
+
+:AcademicDifficulty a :AcademicConcern ; :relatedConcern :StudyPlanning .
+:StudyPlanning a :AcademicConcern ; :recommendsResource :StudyPlanningGuide, :WorkloadGuide, :StudyPlanExample .
+:TimeManagement a :AcademicConcern ; :recommendsResource :WorkloadGuide .
+:ExamPreparation a :AcademicConcern ; :relatedConcern :StudyPlanning ; :recommendsResource :ExamStressGuide .
+:ExamStress a :WellbeingConcern ; :relatedConcern :TimeManagement ; :recommendsResource :ExamStressGuide, :WhoStressGuide .
+:ExamProcedure a :AcademicConcern ; :recommendsResource :KDUExamRules .
+:CareerPlanning a :AcademicConcern ; :recommendsResource :KDUCareerGuidance .
+:Mentoring a :AcademicConcern ; :recommendsResource :KDUSocialSciencesHandbook .
+:Stress a :WellbeingConcern ; :recommendsResource :WhoStressGuide, :CopingExample .
+:AdjustmentDifficulty a :WellbeingConcern ; :relatedConcern :Loneliness ;
+    :recommendsResource :AdjustmentGuide .
+:Loneliness a :WellbeingConcern ; :recommendsResource :AdjustmentGuide .
+:CounsellingAccess a :WellbeingConcern ;
+    :recommendsResource :KDUCounselling, :KDUSocialSciencesHandbook, :KDUCounsellingPoster, :KDUComputingCounsellors .
+:ReferralNeed a :WellbeingConcern ; :requiresReferral :KDUCounselling, :KDUComputingCounsellors .
+:CrisisRisk a :WellbeingConcern ; :requiresReferral :NationalHelpline .
+
+:StudyPlanningGuide a :GuidanceDocument ; :documentId "study_planning" ; rdfs:label "Preparing for exams" .
+:WorkloadGuide a :GuidanceDocument ; :documentId "academic_workload" ; rdfs:label "Managing stress" .
+:ExamStressGuide a :GuidanceDocument ; :documentId "exam_stress" ; rdfs:label "Exam stress" .
+:WhoStressGuide a :GuidanceDocument ; :documentId "who_stress" ; rdfs:label "Doing What Matters in Times of Stress" .
+:AdjustmentGuide a :GuidanceDocument ; :documentId "adjustment" ; rdfs:label "Advice for students feeling lonely or homesick" .
+:KDUCounselling a :CounsellingService ; :documentId "kdu_counselling" ; :appliesTo :KDUUndergraduates ;
+    rdfs:label "KDU student counselling" ; :sourceUrl <https://kdu.ac.lk/facilities-for-students/> ;
+    rdfs:comment "Campus availability varies. Refer to the official facilities overview." .
+:KDUSocialSciencesHandbook a :AcademicResource, :GuidanceDocument ; :documentId "kdu_social_sciences_2025" ;
+    :appliesTo :KDUUndergraduates ; :audienceTerm "social sciences", "intake 42" ;
+    rdfs:label "BSc in Social Sciences Handbook 2025, Intake 42" .
+:KDUExamRules a :AcademicResource, :GuidanceDocument ; :documentId "kdu_exam_regulations_2024" ;
+    :appliesTo :KDUUndergraduates ; rdfs:label "Rules for the Conduct of Degree Programmes 2024" .
+:KDUCareerGuidance a :AcademicResource ; :documentId "kdu_career_guidance" ;
+    :appliesTo :KDUUndergraduates ; rdfs:label "KDU Career Guidance Unit" .
+:NationalHelpline a :ReferralService ; :documentId "national_helpline" ;
+    rdfs:label "Sri Lanka National Mental Health Helpline" .
+:ExamRecords a :AcademicConcern ; :recommendsResource :KDUExaminationDivision .
+:KDUExaminationDivision a :AcademicResource ; :documentId "kdu_examination_division" ; :appliesTo :KDUUndergraduates .
+:KDUCounsellingPoster a :GuidanceDocument ; :documentId "kdu_counselling_poster" ; :appliesTo :KDUUndergraduates .
+:KDUComputingCounsellors a :CounsellingService ; :documentId "kdu_computing_counsellors" ; :appliesTo :KDUUndergraduates ;
+    :programmeTerm "faculty of computing", "computing", "information technology", "information systems", "IT", "IS",
+                   "computer science", "software engineering", "computer engineering", "data science" .
+:StudyPlanExample a :GuidanceDocument ; :documentId "example_study_plan" .
+:CopingExample a :GuidanceDocument ; :documentId "example_coping_step" .
+:Attendance a :AcademicConcern ; :recommendsResource :IT42Attendance .
+:IT42Attendance a :AcademicResource, :GuidanceDocument ; :documentId "kdu_it42_attendance" ;
+    :appliesTo :KDUUndergraduates ; :audienceTerm "intake 42" ;
+    :programmeTerm "information technology", "information systems", "IT", "IS" .
+:Assessment a :AcademicConcern ; :recommendsResource :IT42Assessment .
+:IT42Assessment a :AcademicResource, :GuidanceDocument ; :documentId "kdu_it42_assessment" ;
+    :appliesTo :KDUUndergraduates ; :audienceTerm "intake 42" ;
+    :programmeTerm "information technology", "information systems", "IT", "IS" .
+:Resit a :AcademicConcern ; :recommendsResource :IT42Resits .
+:IT42Resits a :AcademicResource, :GuidanceDocument ; :documentId "kdu_it42_resits" ;
+    :appliesTo :KDUUndergraduates ; :audienceTerm "intake 42" ;
+    :programmeTerm "information technology", "information systems", "IT", "IS" .
+:AcademicProgress a :AcademicConcern ; :recommendsResource :IT42Progress .
+:IT42Progress a :AcademicResource, :GuidanceDocument ; :documentId "kdu_it42_progress" ;
+    :appliesTo :KDUUndergraduates ; :audienceTerm "intake 42" ;
+    :programmeTerm "information technology", "information systems", "IT", "IS" .
+
+:Attendance :recommendsResource :CSSEAttendance .
+:CSSEAttendance a :AcademicResource, :GuidanceDocument ; :documentId "kdu_cs_se_attendance" ;
+    :appliesTo :KDUUndergraduates ; :intakeUnverified true ;
+    :programmeTerm "computer science", "software engineering", "CS", "SE" .
+:Assessment :recommendsResource :CSSEAssessment .
+:CSSEAssessment a :AcademicResource, :GuidanceDocument ; :documentId "kdu_cs_se_assessment" ;
+    :appliesTo :KDUUndergraduates ; :intakeUnverified true ;
+    :programmeTerm "computer science", "software engineering", "CS", "SE" .
+:Resit :recommendsResource :CSSEResits .
+:CSSEResits a :AcademicResource, :GuidanceDocument ; :documentId "kdu_cs_se_resits" ;
+    :appliesTo :KDUUndergraduates ; :intakeUnverified true ;
+    :programmeTerm "computer science", "software engineering", "CS", "SE" .
+:AcademicProgress :recommendsResource :CSSEProgress .
+:CSSEProgress a :AcademicResource, :GuidanceDocument ; :documentId "kdu_cs_se_progress" ;
+    :appliesTo :KDUUndergraduates ; :intakeUnverified true ;
+    :programmeTerm "computer science", "software engineering", "CS", "SE" .

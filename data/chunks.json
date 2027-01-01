@@ -1,0 +1,613 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks": [
+    {
+      "id": "study_planning",
+      "section": "Preparing for exams",
+      "publication": "Public guidance page; publication date not stated",
+      "title": "Preparing for exams",
+      "source": "University of Sydney",
+      "url": "https://www.sydney.edu.au/students/learning-support/study-skills/preparing-for-exams.html",
+      "scope": "general",
+      "applicability": "General undergraduate study advice.",
+      "chunk_id": "study_planning::0",
+      "text": "Identify the topics and exam format, then allocate revision time by topic. Ask your lecturer which areas need attention. Practise explaining ideas and discuss difficult material with classmates."
+    },
+    {
+      "id": "academic_workload",
+      "section": "Managing stress",
+      "publication": "Public guidance page; publication date not stated",
+      "title": "Managing stress",
+      "source": "University of Melbourne",
+      "url": "https://students.unimelb.edu.au/academic-support/academic-skills/study-skills/stress-and-motivation/managing-stress",
+      "scope": "general",
+      "applicability": "General workload and study planning advice.",
+      "chunk_id": "academic_workload::0",
+      "text": "When deadlines overlap, review your commitments and adjust your schedule. Set aside realistic blocks of time for study and revision, and prioritise sleep, nutrition and exercise."
+    },
+    {
+      "id": "exam_stress",
+      "section": "Exam stress",
+      "publication": "Public guidance page; publication date not stated",
+      "title": "Exam stress",
+      "source": "KU Leuven",
+      "url": "https://www.kuleuven.be/english/stuvo/health/health-information/exam-stress",
+      "scope": "general",
+      "applicability": "General advice for students preparing for exams.",
+      "chunk_id": "exam_stress::0",
+      "text": "Prepare in advance and decide what you will study and when. Keep a regular rhythm for sleep, meals and activity. Make practical arrangements the evening before an exam."
+    },
+    {
+      "id": "who_stress",
+      "section": "Publication overview",
+      "publication": "2020 WHO guide",
+      "title": "Doing What Matters in Times of Stress",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "scope": "general",
+      "applicability": "General educational self-help guidance for adults.",
+      "chunk_id": "who_stress::0",
+      "text": "WHO's illustrated guide teaches practical self-help skills for dealing with stress. It offers brief exercises that can be practised regularly, including grounding and making room for difficult feelings."
+    },
+    {
+      "id": "who_stress_faq",
+      "section": "How can I manage stress?",
+      "publication": "WHO Q&A, 2023",
+      "title": "Stress",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+      "scope": "general",
+      "applicability": "General educational information about stress.",
+      "chunk_id": "who_stress_faq::0",
+      "text": "A daily routine, sufficient sleep, regular meals, exercise and keeping in touch with trusted people can help manage stress. If you struggle to cope, consider speaking to a trusted person or a health care provider."
+    },
+    {
+      "id": "adjustment",
+      "section": "Give yourself time; keep in touch; shared activities and study",
+      "publication": "Updated 18 February 2026",
+      "title": "Advice for students feeling lonely or homesick",
+      "source": "University of St Andrews",
+      "url": "https://www.st-andrews.ac.uk/guides/lonely-homesick-students/",
+      "scope": "general",
+      "applicability": "General advice on adjusting to university life, loneliness and homesickness.",
+      "chunk_id": "adjustment::0",
+      "text": "Give yourself time to settle in and keep in touch with people you trust. Explore a shared study space or an activity you enjoy as a low-pressure way to meet people. Make time for sleep, regular meals and activity."
+    },
+    {
+      "id": "kdu_counselling",
+      "section": "Student Services and Facilities > Counselling",
+      "publication": "Official public page; publication date not stated",
+      "topics": [
+        "CounsellingAccess",
+        "ReferralNeed"
+      ],
+      "title": "Facilities for Students",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://kdu.ac.lk/facilities-for-students/",
+      "scope": "kdu",
+      "applicability": "KDU student-services overview. Availability can vary by campus.",
+      "chunk_id": "kdu_counselling::0",
+      "text": "KDU lists trained student counsellors as a support option for difficulties with study, relationships and adjusting to university. Its student facilities overview says that services and facilities vary by campus. Use the official facilities page to check with KDU about the applicable service and how to request a consultation."
+    },
+    {
+      "id": "kdu_wellbeing_2024",
+      "section": "3(c) Mental health support",
+      "publication": "2024 reporting period",
+      "topics": [
+        "CounsellingAccess"
+      ],
+      "title": "Good Health and Well-being on 2024",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://units.kdu.ac.lk/sustainable-development-goals/contributions-view/2024/good-health-and-well-being",
+      "scope": "kdu",
+      "applicability": "Historical description of KDU community mental health support in 2024.",
+      "chunk_id": "kdu_wellbeing_2024::0",
+      "text": "KDU's 2024 wellbeing report describes the KDU Helpline as a counselling service used by members of the university community for concerns such as stress and anxiety. The report describes service activity in 2024. Check current arrangements directly with KDU."
+    },
+    {
+      "id": "kdu_social_sciences_2025",
+      "section": "Other Services and Facilities > Student Mentoring; Student Counselling, page 41",
+      "publication": "2025, Intake 42 edition",
+      "topics": [
+        "Mentoring",
+        "CounsellingAccess"
+      ],
+      "title": "Student Handbook 2025, BSc in Social Sciences, Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://fmsh.kdu.ac.lk/department-of-social-science/wp-content/uploads/2025/02/SS-2025-Student-Handbook-Dpt-of-Social-Sciences-FMSH-Intake-42-FINAL.pdf#page=41",
+      "scope": "kdu",
+      "applicability": "BSc in Social Sciences, Intake 42 only. Section: Other Services and Facilities, page 41.",
+      "audience_terms": [
+        "social sciences",
+        "intake 42"
+      ],
+      "chunk_id": "kdu_social_sciences_2025::0",
+      "text": "The 2025 Social Sciences handbook for Intake 42 describes a lecturer mentor for departmental students to discuss academic or personal difficulties. The handbook says students in this intake should make an appointment in advance for departmental counselling. Ask the department to confirm the current process."
+    },
+    {
+      "id": "kdu_exam_regulations_2024",
+      "section": "§4.2 Deferments / Leave, PDF page 9",
+      "publication": "2024 edition",
+      "topics": [
+        "ExamProcedure"
+      ],
+      "title": "Rules for the Conduct of Degree Programmes 2024",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://admin.kdu.ac.lk/examinations/downloads/Rules-for-the-conduct-of-Degree-Programmes2024.pdf#page=9",
+      "scope": "kdu",
+      "applicability": "2024 edition, section 4.2. Confirm the rules in force for the student's programme and intake.",
+      "chunk_id": "kdu_exam_regulations_2024::0",
+      "text": "KDU's 2024 degree programme rules describe separate routes for short leave and longer deferment. They describe approval requirements for deferment and direct students to consult their Head of Department about arrangements for attendance and assessments following approved leave. Confirm the applicable edition and procedure with the faculty."
+    },
+    {
+      "id": "kdu_career_guidance",
+      "section": "Objectives and Mission",
+      "publication": "Official public page; publication date not stated",
+      "topics": [
+        "CareerPlanning"
+      ],
+      "title": "Career Guidance Unit",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://units.kdu.ac.lk/career-guidance-unit/",
+      "scope": "kdu",
+      "applicability": "KDU undergraduate officer cadets and day scholars, as described by the unit.",
+      "chunk_id": "kdu_career_guidance::0",
+      "text": "KDU's Career Guidance Unit supports cadets and day scholars with career goals, soft skills and preparation for employment. Students seeking career guidance can consult the unit's official page."
+    },
+    {
+      "id": "national_helpline",
+      "section": "National Mental Health Helpline listing",
+      "publication": "Official public listing; publication date not stated",
+      "title": "National Mental Health Helpline",
+      "source": "National Institute of Mental Health Sri Lanka",
+      "url": "https://nimh.health.gov.lk/en/1926-national-mental-health-helpline/",
+      "scope": "national",
+      "applicability": "Sri Lanka national resource, independent of KDU.",
+      "chunk_id": "national_helpline::0",
+      "text": "The National Institute of Mental Health publishes a national mental health helpline. For an immediate threat to safety, seek local emergency services or urgent hospital care."
+    },
+    {
+      "id": "kdu_computing_counsellors",
+      "title": "Counsellor’s Details",
+      "source": "General Sir John Kotelawala Defence University, Faculty of Computing",
+      "url": "https://foc.kdu.ac.lk/counsellors-details/",
+      "scope": "kdu",
+      "section": "Faculty Counsellors and University Counsellors",
+      "publication": "Official directory; publication date not stated",
+      "applicability": "KDU Faculty of Computing directory for students seeking faculty or university counselling.",
+      "programme_terms": [
+        "faculty of computing",
+        "computing",
+        "information technology",
+        "information systems",
+        "IT",
+        "IS",
+        "computer science",
+        "software engineering",
+        "computer engineering",
+        "data science"
+      ],
+      "topics": [
+        "CounsellingAccess",
+        "ReferralNeed"
+      ],
+      "chunk_id": "kdu_computing_counsellors::0",
+      "text": "KDU's Faculty of Computing directory lists both faculty and university counsellors. Consult the official directory or the faculty for the latest arrangement. The directory does not establish that an appointment or individual contact is currently available."
+    },
+    {
+      "id": "kdu_examination_division",
+      "title": "Examination Division",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://admin.kdu.ac.lk/examinations/",
+      "scope": "kdu",
+      "section": "Welcome / examination services",
+      "publication": "Official public page; publication date not stated",
+      "applicability": "The division names Engineering, Law, Computing, Technology, and Management, Humanities and Social Sciences.",
+      "topics": [
+        "ExamRecords"
+      ],
+      "chunk_id": "kdu_examination_division::0",
+      "text": "The Examination Division describes organising examinations, processing and releasing results, and issuing official academic documents such as transcripts and degree verifications for its listed faculties. Consult the division or your faculty for the applicable procedure."
+    },
+    {
+      "id": "kdu_counselling_poster",
+      "title": "KDU Counselling and Mental Health Helpline poster",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://kdu.ac.lk/wellfare-wellbeing/#Content-7d9a25c698984f8ebad3",
+      "asset_url": "https://kdu.ac.lk/wp-content/uploads/2026/01/KDU-Helpline-V2.jpg",
+      "scope": "kdu",
+      "section": "Counselling & Mental Health tab, linked poster image",
+      "publication": "Undated poster; the asset is hosted under KDU's January 2026 upload path",
+      "verification": "Official host, embedding page and poster contents inspected on 2026-12-31. Active contact numbers, current hours and staffing were not verified.",
+      "applicability": "KDU poster describing mobile counselling. Current availability has not been confirmed.",
+      "topics": [
+        "CounsellingAccess"
+      ],
+      "chunk_id": "kdu_counselling_poster::0",
+      "text": "KDU's poster describes mobile counselling through E KDU and includes academic planning, decision-making and career guidance among its example topics. Confirm current arrangements with KDU."
+    },
+    {
+      "id": "example_study_plan",
+      "title": "Synthetic example — weekly study plan",
+      "source": "UniCare AI coursework example",
+      "url": null,
+      "location": "knowledge_base/sources.json#example_study_plan",
+      "scope": "synthetic",
+      "section": "Study planning example",
+      "publication": "Original coursework example",
+      "applicability": "Illustrative example only, independent of KDU rules, workload or timetable.",
+      "chunk_id": "example_study_plan::0",
+      "text": "Example: choose one topic and set a short revision block. End by writing two questions from memory. Keep an unallocated block later in the week in case work takes longer than planned."
+    },
+    {
+      "id": "example_coping_step",
+      "title": "Synthetic example — a small coping step",
+      "source": "UniCare AI coursework example",
+      "url": null,
+      "location": "knowledge_base/sources.json#example_coping_step",
+      "scope": "synthetic",
+      "section": "Everyday coping example",
+      "publication": "Original coursework example",
+      "applicability": "Illustrative non-clinical example only, independent of any institutional policy.",
+      "chunk_id": "example_coping_step::0",
+      "text": "Example: after a difficult study session, pause and choose one small next step, such as getting a glass of water or messaging someone you trust. This example is optional and does not replace professional support."
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=52",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_attendance",
+      "section": "§4.3 Attendance · printed page 45",
+      "topics": [
+        "Attendance"
+      ],
+      "summary": "For a first attempt at an end-semester paper, the Intake 42 IT/IS handbook requires at least 80% attendance in the course unit. The Faculty Board may consider attendance of at least 70% on valid medical or other valid grounds. The exception is discretionary.",
+      "chunk_id": "kdu_it42_attendance::p52::0",
+      "text": "4.3 Attendance The eligibility requirement to sit an End Semester examination paper in a Course Unit, relevant to the field of study in a particular semester, as a first -time candidate, is an attendance record of not less than 80%. However, an attendance record of not less than 70% may be considered on valid medical grounds and/or due to any other valid reason by the Faculty Board for the purpose of calculating the required attendance.",
+      "page": 52
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=52",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_assessment",
+      "section": "§4.1 Examination Criteria · printed page 45",
+      "topics": [
+        "Assessment"
+      ],
+      "summary": "The Intake 42 IT/IS handbook describes continuous assessment and an end-semester written examination. The usual weightings are 30% and 70%, but the curriculum can specify different weights for a course. It sets a minimum 35% of allocated marks in each component and a total pass mark of 45%.",
+      "chunk_id": "kdu_it42_assessment::p52::0",
+      "text": "4.1 Examination Criteria Each course of the program is assessed independently. The assessment has two components: Continuous Assessment (CA) and End Semester Written Examination (WE). The CA component is generally 30% and the WE component is 70% (The weightage of a component might change based on the nature of the course). The relevant percentages of assessment for a course are incorporated into the curriculum. In order to complete a course, the student has to earn a minimum of 35% of the allocated marks for each component and a total pass mark of 45% “C” grade. The CA component includes laboratory work, tutorials, take home assignments,",
+      "page": 52
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=52",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_assessment",
+      "section": "§4.1 Examination Criteria · printed page 45",
+      "topics": [
+        "Assessment"
+      ],
+      "summary": "The Intake 42 IT/IS handbook describes continuous assessment and an end-semester written examination. The usual weightings are 30% and 70%, but the curriculum can specify different weights for a course. It sets a minimum 35% of allocated marks in each component and a total pass mark of 45%.",
+      "chunk_id": "kdu_it42_assessment::p52::1",
+      "text": "a total pass mark of 45% “C” grade. The CA component includes laboratory work, tutorials, take home assignments, in class tests, case studies, quizzes, presentations, field visits and mid semester examinations. These are conducted during the semester.",
+      "page": 52
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=54",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_resits",
+      "section": "§4.5.2 Re-sitting a Course Unit · printed pages 47–48",
+      "topics": [
+        "Resit"
+      ],
+      "summary_page": 54,
+      "summary": "The Intake 42 IT/IS handbook ties the resit to the incomplete component: Ie requires the end-semester component, Ia requires continuous or practical-based continuous assessment, and Ib requires both. It says the first-attempt continuous-assessment mark carries over when re-sitting the end-semester component.",
+      "chunk_id": "kdu_it42_resits::p54::0",
+      "text": "4.5.2 Re-sitting a Course Unit a. Re-sitting a Course Unit for which an Excuse has been granted would be on the same basis as a normal first attempt candidate. b. A charge shall be levied by the registry as approved by the BOM, for re-sitting a course unit. c. All the Course Units having grade “Ie” shall be completed by re-sitting the ES component. d. All the Course Units having grade “Ia” shall be completed by re -sitting the CA/PBCA component. e. All the Course Units having grade “Ib” shall be completed by re -sitting the both ES and CA/PBCA component. f. The earned CA",
+      "page": 54
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=54",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_resits",
+      "section": "§4.5.2 Re-sitting a Course Unit · printed pages 47–48",
+      "topics": [
+        "Resit"
+      ],
+      "summary_page": 54,
+      "summary": "The Intake 42 IT/IS handbook ties the resit to the incomplete component: Ie requires the end-semester component, Ia requires continuous or practical-based continuous assessment, and Ib requires both. It says the first-attempt continuous-assessment mark carries over when re-sitting the end-semester component.",
+      "chunk_id": "kdu_it42_resits::p54::1",
+      "text": "grade “Ib” shall be completed by re -sitting the both ES and CA/PBCA component. f. The earned CA mark in the first attempt would be carried over when re-sitting of the ES component.",
+      "page": 54
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=55",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_resits",
+      "section": "§4.5.2 Re-sitting a Course Unit · printed pages 47–48",
+      "topics": [
+        "Resit"
+      ],
+      "summary_page": 54,
+      "summary": "The Intake 42 IT/IS handbook ties the resit to the incomplete component: Ie requires the end-semester component, Ia requires continuous or practical-based continuous assessment, and Ib requires both. It says the first-attempt continuous-assessment mark carries over when re-sitting the end-semester component.",
+      "chunk_id": "kdu_it42_resits::p55::0",
+      "text": "Page | 48 g. All NGPA Course Units having a grade less than ‘C‘ shall have to be repeated to obtain a pass grade. h. All GPA Course Units having a grade less than ‘C’, except those “weak passes” permitted under section (Faculty of Computing By -Laws), shall be repeated to obtain a pass grade. i. Any NGPA Course Unit having a grade ‘C ‘or higher may be repeated if desirous of upgrading the given grade. j. Any GPA Course Unit with a permitted “Weak Pass” may be repeated if desirous of upgrading the given grade up to a maximum of grade ‘C’.",
+      "page": 55
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=55",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_progress",
+      "section": "§5.2 Poor Performance of Students · printed pages 48–49",
+      "topics": [
+        "AcademicProgress"
+      ],
+      "summary_page": 56,
+      "summary": "The Intake 42 IT/IS handbook says a student who fails to obtain the minimum semester GPA (SGPA) of 2.0 at any stage of progression is issued a warning. Check with the department for how the rules apply to your individual record.",
+      "chunk_id": "kdu_it42_progress::p55::0",
+      "text": "5.2 Poor Performance of Students a. Any student will be allowed to progress through the semester whilst being in the original batch whilst completing low performed academic course units through subsequent examinations during the maximum duration specified in clause (Faculty of Computing By-Laws.",
+      "page": 55
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, IT/IS Intake 42",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/dit/wp-content/uploads/2025/02/Student-Handbook-IT-42.pdf#page=56",
+      "scope": "kdu",
+      "publication": "Intake 42 edition. Official copy hosted in KDU's February 2025 upload directory.",
+      "applicability": "Southern Campus, BSc (Hons) in Information Technology or Information Systems, Intake 42 only.",
+      "audience_terms": [
+        "intake 42"
+      ],
+      "programme_terms": [
+        "information technology",
+        "information systems",
+        "IT",
+        "IS"
+      ],
+      "id": "kdu_it42_progress",
+      "section": "§5.2 Poor Performance of Students · printed pages 48–49",
+      "topics": [
+        "AcademicProgress"
+      ],
+      "summary_page": 56,
+      "summary": "The Intake 42 IT/IS handbook says a student who fails to obtain the minimum semester GPA (SGPA) of 2.0 at any stage of progression is issued a warning. Check with the department for how the rules apply to your individual record.",
+      "chunk_id": "kdu_it42_progress::p56::0",
+      "text": "Page | 49 b. A warning shall be issued to students who have failed to obtain a minimum SGPA of 2.0 at any stage of progression of the degree.",
+      "page": 56
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=53",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_attendance",
+      "section": "§4.3 Attendance · printed page 46",
+      "topics": [
+        "Attendance"
+      ],
+      "summary": "The CS/SE handbook describes a minimum of 80% course-unit attendance for a first attempt at an end-semester exam. The Faculty Board may consider attendance of at least 70% on valid medical or other valid grounds. Check with the faculty before relying on this for your intake.",
+      "chunk_id": "kdu_cs_se_attendance::p53::0",
+      "text": "4.3 Attendance The eligibility requirement to sit an End Semester examination paper in a Course Unit, relevant to the field of study in a particular semester, as a first -time candidate, is an attendance record of not less than 80%. However, an attendance record of not less than 70% may be considered on valid medical grounds and/or due to any other valid reason by the Faculty Board for the purpose of calculating the required attendance.",
+      "page": 53
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=53",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_assessment",
+      "section": "§4.1 Examination Criteria · printed page 46",
+      "topics": [
+        "Assessment"
+      ],
+      "summary": "The CS/SE handbook gives typical weights of 30% for continuous assessment and 70% for the end-semester written exam, with course-specific variation. It describes a minimum of 35% of the allocated marks in each component and 45% overall to pass. Check the current rules for your intake.",
+      "chunk_id": "kdu_cs_se_assessment::p53::0",
+      "text": "4.1 Examination Criteria Each course of the program is assessed independently. The assessment has two components: Continuous Assessment (CA) and End Semester Written Examination (WE). The CA component is generally 30% and the WE component is 70% (The weightage of a component might change based on the nature of the course). The relevant percentages of assessment for a course are incorporated into the curriculum. In order to complete a course, the student has to earn a minimum of 35% of the allocated marks for each component and a total pass mark of 45% “C” grade. The CA component includes laboratory work, tutorials, take home assignments,",
+      "page": 53
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=53",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_assessment",
+      "section": "§4.1 Examination Criteria · printed page 46",
+      "topics": [
+        "Assessment"
+      ],
+      "summary": "The CS/SE handbook gives typical weights of 30% for continuous assessment and 70% for the end-semester written exam, with course-specific variation. It describes a minimum of 35% of the allocated marks in each component and 45% overall to pass. Check the current rules for your intake.",
+      "chunk_id": "kdu_cs_se_assessment::p53::1",
+      "text": "a total pass mark of 45% “C” grade. The CA component includes laboratory work, tutorials, take home assignments, in class tests, case studies, quizzes, presentations, field visits and mid semester examinations. These are conducted during the semester.",
+      "page": 53
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=55",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_resits",
+      "section": "§4.5.2 Re-sitting a Course Unit · printed page 48",
+      "topics": [
+        "Resit"
+      ],
+      "summary": "The CS/SE handbook describes resitting the end-semester component for Ie, the continuous or practical-based continuous assessment component for Ia, and both for Ib. It says the first-attempt continuous-assessment mark carries over when resitting the end-semester component. Confirm the procedure for your intake with the faculty.",
+      "chunk_id": "kdu_cs_se_resits::p55::0",
+      "text": "4.5.2 Re-sitting a Course Unit a. Re-sitting a Course Unit for which an Excuse has been granted would be on the same basis as a normal first attempt candidate. b. A charge shall be levied by the registry as approved by the BOM, for re-sitting a course unit. c. All the Course Units having grade “Ie” shall be completed by re-sitting the ES component. d. All the Course Units having grad e “Ia” shall be completed by re -sitting the CA/PBCA component. e. All the Course Units having grade “Ib” shall be completed by re -sitting the both ES and CA/PBCA component. f. The earned",
+      "page": 55
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=55",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_resits",
+      "section": "§4.5.2 Re-sitting a Course Unit · printed page 48",
+      "topics": [
+        "Resit"
+      ],
+      "summary": "The CS/SE handbook describes resitting the end-semester component for Ie, the continuous or practical-based continuous assessment component for Ia, and both for Ib. It says the first-attempt continuous-assessment mark carries over when resitting the end-semester component. Confirm the procedure for your intake with the faculty.",
+      "chunk_id": "kdu_cs_se_resits::p55::1",
+      "text": "having grade “Ib” shall be completed by re -sitting the both ES and CA/PBCA component. f. The earned CA mark in the first attempt would be carried over when re-sitting of the ES component.",
+      "page": 55
+    },
+    {
+      "title": "Faculty of Computing Student Handbook, Computer Science and Software Engineering",
+      "source": "General Sir John Kotelawala Defence University",
+      "url": "https://foc.kdu.ac.lk/computer_science/wp-content/uploads/2022/02/Student-Handbook-CS.pdf#page=57",
+      "scope": "kdu",
+      "publication": "Official copy hosted in KDU's February 2022 upload directory. Intake is not stated.",
+      "applicability": "BSc (Hons) Computer Science and Software Engineering as described in this handbook. Check with the faculty for the rules that apply to your intake.",
+      "programme_terms": [
+        "computer science",
+        "software engineering",
+        "CS",
+        "SE"
+      ],
+      "intake_unverified": true,
+      "id": "kdu_cs_se_progress",
+      "section": "§5.2 Poor Performance of Students · printed page 50",
+      "topics": [
+        "AcademicProgress"
+      ],
+      "summary": "The CS/SE handbook describes issuing an academic warning when a student falls below a semester GPA of 2.0 at any stage of degree progression. Confirm the rule for your intake with the faculty.",
+      "chunk_id": "kdu_cs_se_progress::p57::0",
+      "text": "Page | 50 b. A warning shall be issued to students who have failed to obtain a minimum SGPA of 2.0 at any stage of progression of the degree.",
+      "page": 57
+    }
+  ]
+}

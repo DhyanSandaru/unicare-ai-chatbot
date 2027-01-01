@@ -1,0 +1,26 @@
+[project]
+name = "unicare-ai"
+version = "0.1.0"
+description = "Local ontology-enhanced counselling support for KDU undergraduates"
+readme = "README.md"
+authors = [
+    { name = "DhyanSandaru", email = "160105757+DhyanSandaru@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.8,<2",
+    "numpy>=1.26,<3",
+    "ollama>=0.4,<1",
+    "pypdf>=6,<7",
+    "pytest>=8,<10",
+    "rdflib>=7,<8",
+    "sentence-transformers>=3,<6",
+    "streamlit>=1.35,<2",
+]
+
+[project.scripts]
+unicare-ai = "unicare_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
