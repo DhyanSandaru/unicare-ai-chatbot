@@ -31,3 +31,9 @@
 - Added the supplied handbook and its official KDU source. Indexed assessment, attendance, the resit components, and the academic warning rule. The handbook names both programmes and gives no intake, so retrieval and the ontology exclude it from numbered-intake questions.
 - Rebuilt the FAISS index from 25 to 31 chunks. All 31 pytest checks passed, including CS and SE answers with PDF page citations and exclusions for unsupported programmes and intakes. The earlier coursework evaluation outputs retain their original results.
 - Updated the PDF and editable Word coursework drafts with the CS/SE source, scope and regression checks. Both retain the 14-page structure. The Word original was locked, so the revision was saved beside it.
+
+## 2027-01-01 — Crisis phrase regression
+
+- Reproduced the reported failure with a fictional query and a stub generator. The old matcher recognized `hurt myself` but missed `hurting myself`, so `overwhelmed` was classified as Stress and the pipeline entered `generated_guidance`.
+- Expanded the safety matcher for inflected self-harm disclosures and explicit immediate intent. Added checks for accidental injury, direct denial, and passing references. The existing early crisis route and response are unchanged.
+- All 75 pytest checks passed. The [supplemental safety evaluation](../data/evaluation_safety_regression.json) records 34 crisis runs across both ontology settings with zero classification, ontology lookup, retrieval or Ollama client calls, plus nine negative checks. The earlier evaluation exports are preserved.
